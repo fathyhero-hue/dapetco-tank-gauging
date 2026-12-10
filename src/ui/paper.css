@@ -1,0 +1,28 @@
+.ticket-paper{background:#fff;color:#102b46;font:12px/1.2 Arial,sans-serif;font-variant-numeric:tabular-nums;padding:16px;text-align:left;box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.paper-scroll .ticket-paper{min-width:1024px}
+.ticket-title{display:flex;align-items:center;gap:18px;border-top:4px solid #102b46;border-bottom:1px solid #2875a9;padding:7px 3px;font:bold 22px/1.15 Arial,sans-serif}
+.ticket-title img{width:62px;height:62px;object-fit:contain;flex:none}
+.ticket-paper table{border-collapse:collapse;table-layout:fixed;width:100%;font:inherit;color:inherit}
+.ticket-paper td,.ticket-paper th{padding:1px 3px;border:1px solid #a4b1bb;background:white;text-align:center;vertical-align:middle;overflow-wrap:normal;word-break:normal}
+.ticket-paper .metadata td{text-align:left;border:0;height:20px;padding-left:8px;white-space:pre-wrap;font-weight:600}
+.ticket-paper .groups th{height:22px;color:white;background:#102b46;border-color:#102b46}
+.ticket-paper .groups th:nth-child(2){background:#2875a9;border-color:#2875a9}
+.ticket-paper .columns th{font-size:11px;height:36px;background:#e4edf3;border-bottom:2px solid #637b8c}
+.ticket-paper .readings td{height:16px;color:#1d2d3d}
+.ticket-paper .sum td{height:25px;background:#d9e6ef;font-weight:bold;border-top:2px solid #102b46}
+.ticket-paper .shipping td{font-weight:bold;background:#f3f6f8;height:23px;white-space:pre-wrap}
+.ticket-paper .sign td{text-align:left;padding-left:8px;border:0;height:20px}
+.ticket-paper .sign:nth-child(3) td{color:#102b46;background:#e4edf3;font-weight:bold;border-top:1px solid #667d8e}
+.ticket-paper .sign:nth-child(4) td{font-weight:bold}
+.ticket-paper .sign:nth-last-child(-n+2) td{height:23px;border-bottom:1px solid #abb7bf;color:#405361}
+.ticket-paper small{display:block;padding-top:7px;font:9px Arial,sans-serif;color:#445566}
+.ticket-footer{break-inside:avoid}
+@media print{
+ html,body{background:#fff!important}
+ .ticket-paper{padding:0;font-size:8pt}
+ .ticket-title{font-size:17pt;padding:4px 3px}
+ .ticket-title img{height:48px;width:48px}
+ .ticket-paper .columns th{font-size:8pt}
+ .ticket-paper thead{display:table-header-group}
+ .ticket-paper tr{break-inside:avoid}
+}

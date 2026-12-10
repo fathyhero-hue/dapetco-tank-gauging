@@ -1,0 +1,36 @@
+{
+  "name": "crude-oil-tank-gauging",
+  "version": "2.0.1",
+  "author": "Fathy Hero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "vite build && node scripts/build-worker.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cairo": "^5.2.0",
+    "big.js": "^7.0.1",
+    "csv-parse": "^7.0.3",
+    "idb": "^8.0.4",
+    "lucide-react": "^1.89.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "write-excel-file": "4.1.1"
+  },
+  "devDependencies": {
+    "@types/big.js": "^7.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "fake-indexeddb": "^6.2.9",
+    "playwright-core": "^1.65.2",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.0.0",
+    "vite": "^7.0.0",
+    "vitest": "4.1.12"
+  }
+}
