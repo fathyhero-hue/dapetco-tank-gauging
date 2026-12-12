@@ -1,0 +1,4 @@
+tankId,revision,minCm,maxCm,levelCm,volumeBbl
+1B,DEMO-1B-001,0,2,0,0.000
+1B,DEMO-1B-001,0,2,1,1.250
+1B,DEMO-1B-001,0,2,2,2.500
